@@ -1,0 +1,7 @@
+{
+    "name": "MyUtils.Editor",
+    "rootNamespace": "MyUtils.Editor",
+    "references": ["MyUtils.Runtime"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "dev.keikuethas.keikutils",
+  "version": "1.0.0",
+  "displayName": "KeikUtils",
+  "description": "Common utilities for Unity projects",
+  "unity": "6000.0",
+  "type": "library",
+  "keywords": ["utilities", "extensions"],
+  "author": {
+    "name": "Keikuethas",
+    "email": "keikuethas@yandex.ru"
+  }
+}
