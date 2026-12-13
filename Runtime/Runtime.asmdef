@@ -1,7 +1,14 @@
 {
-    "name": "KeikUtils.Runtime",
-    "rootNamespace": "KeikUtils",
+    "name": "dev.keikuethas.keikutils",
+    "rootNamespace": "",
     "references": [],
     "includePlatforms": [],
-    "excludePlatforms": ["Editor"]
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
