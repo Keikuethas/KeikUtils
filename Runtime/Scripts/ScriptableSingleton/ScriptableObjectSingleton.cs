@@ -4,13 +4,14 @@ using System.Reflection;
 using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
+using UnityEngine.ResourceManagement.AsyncOperations;
 
 namespace KeikUtils
 {
     // Registry to auto-reset all singletons when in editor
     internal static class SingletonRegistry
     {
-        public static readonly List<Action> ResetActions = new();
+        public static readonly List<Action> ResetActions = [];
     }
 
     public abstract class ScriptableObjectSingleton<T> : ScriptableObject
