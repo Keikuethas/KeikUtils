@@ -1,6 +1,6 @@
 {
-    "name": "MyUtils.Runtime",
-    "rootNamespace": "MyUtils",
+    "name": "KeikUtils.Runtime",
+    "rootNamespace": "KeikUtils",
     "references": [],
     "includePlatforms": [],
     "excludePlatforms": ["Editor"]

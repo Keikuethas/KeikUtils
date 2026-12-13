@@ -1,7 +1,7 @@
 {
-    "name": "MyUtils.Editor",
-    "rootNamespace": "MyUtils.Editor",
-    "references": ["MyUtils.Runtime"],
+    "name": "KeikUtils.Editor",
+    "rootNamespace": "KeikUtils.Editor",
+    "references": ["KeikUtils.Runtime"],
     "includePlatforms": ["Editor"],
     "excludePlatforms": []
 }
