@@ -1,24 +1,27 @@
 using UnityEngine;
 
-public abstract class SceneSingleton<T> where T: MonoBehaviour
+namespace KeikUtils
 {
-    private static T instance;
-    private static readonly string singletonName = typeof(T).Name;
-
-    protected static T CreateInstance()
+    public abstract class SceneSingleton<T> where T : MonoBehaviour
     {
-        GameObject gameObject = new(singletonName);
-        return gameObject.AddComponent<T>();
-    }
+        private static T instance;
+        private static readonly string singletonName = typeof(T).Name;
 
-    public static T Value
-    {
-        get
+        protected static T CreateInstance()
         {
-            if (instance == null)
-                instance = CreateInstance();
+            GameObject gameObject = new(singletonName);
+            return gameObject.AddComponent<T>();
+        }
 
-            return instance;
+        public static T Value
+        {
+            get
+            {
+                if (instance == null)
+                    instance = CreateInstance();
+
+                return instance;
+            }
         }
     }
 }
