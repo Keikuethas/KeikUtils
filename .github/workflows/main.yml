@@ -1,10 +1,9 @@
-name: CI
-
-on:
-  push:
-    branches: [main]
+name: Meta Check
+on: pull_request
 
 jobs:
-  meta:
-    name: Unity meta files check
-    uses: DeNA/unity-meta-check@v4.0.1
+  meta-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: DeNA/unity-meta-check@v3
