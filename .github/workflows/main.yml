@@ -1,2 +1,10 @@
-  name: Unity meta files check
-  uses: DeNA/unity-meta-check@v4.0.1
+name: CI
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  meta:
+    name: Unity meta files check
+    uses: DeNA/unity-meta-check@v4.0.1
